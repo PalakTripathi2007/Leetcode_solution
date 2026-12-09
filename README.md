@@ -128,6 +128,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0283-move-zeroes) |
+| [0416-partition-equal-subset-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0416-partition-equal-subset-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0733-flood-fill) |
@@ -240,6 +241,7 @@
 | [0032-longest-valid-parentheses](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0118-pascals-triangle](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0119-pascals-triangle-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0416-partition-equal-subset-sum) |
 | [0678-valid-parenthesis-string](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0678-valid-parenthesis-string) |
 ## Divide and Conquer
 |  |
@@ -323,4 +325,12 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
