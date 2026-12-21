@@ -130,6 +130,7 @@
 | [0238-product-of-array-except-self](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0304-range-sum-query-2d-immutable) |
 | [0416-partition-equal-subset-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0416-partition-equal-subset-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0695-max-area-of-island) |
@@ -154,6 +155,7 @@
 | [0225-implement-stack-using-queues](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -165,6 +167,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## Sorting
@@ -279,6 +282,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0200-number-of-islands) |
+| [0304-range-sum-query-2d-immutable](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0304-range-sum-query-2d-immutable) |
 | [0695-max-area-of-island](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0733-flood-fill) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3898-find-the-degree-of-each-vertex) |
