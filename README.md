@@ -136,6 +136,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0733-flood-fill) |
+| [0896-monotonic-array](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0896-monotonic-array) |
 | [0997-find-the-town-judge](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0997-find-the-town-judge) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
