@@ -32,6 +32,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0283-move-zeroes) |
+| [1768-merge-strings-alternately](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1768-merge-strings-alternately) |
 ## Tree
 |  |
 | ------- |
@@ -297,6 +298,7 @@
 | [0856-score-of-parentheses](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1768-merge-strings-alternately](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1768-merge-strings-alternately) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Bracket Sequences
