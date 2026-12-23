@@ -138,6 +138,7 @@
 | [0733-flood-fill](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0733-flood-fill) |
 | [0896-monotonic-array](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0896-monotonic-array) |
 | [0997-find-the-town-judge](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0997-find-the-town-judge) |
+| [1051-height-checker](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1051-height-checker) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -181,6 +182,7 @@
 | [0147-insertion-sort-list](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0147-insertion-sort-list) |
 | [0229-majority-element-ii](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0229-majority-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [1051-height-checker](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1051-height-checker) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -361,4 +363,12 @@
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1757-recyclable-and-low-fat-products) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
