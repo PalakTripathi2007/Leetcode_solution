@@ -154,6 +154,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -306,6 +307,7 @@
 | [1768-merge-strings-alternately](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1768-merge-strings-alternately) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -323,6 +325,7 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/PalakTripathi2007/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
